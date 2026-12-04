@@ -17,7 +17,7 @@ artdesign 是一个 macOS 原生应用（SwiftUI），把设计师和产品经�
 
 - **风格库**：每套风格是一份 `DESIGN.md`（配色、字体、圆角、组件规则），任意 Coding Agent 都能直接读取并按它写页面
 - **提取风格**：内置浏览器打开任意网页，一键抽出配色、字体、圆角、阴影与布局骨架，生成新的 `DESIGN.md`
-- **Fork 页面**：把现成页面存成单文件 HTML，放进「我的设计」继续改字、评论、加页面
+- **复刻页面**：多页收集网页 / 截图 / HTML，一键生成 1:1 复刻提示词，放进「我的设计」继续改字、评论、切换页面
 - **新建设计**：选风格、写需求、加参考图，生成第一屏；没有 Key 时直接给出可复制给 Agent 的提示词
 - **需求文档**：标准 PRD / 一页纸 / 埋点 / 迭代说明四套模板，Markdown 编辑与预览，可绑定到设计
 - **连接 Agent**：App 自身就是 MCP 服务器，一键接入 22 个 Agent
@@ -50,7 +50,7 @@ App 自身是 MCP stdio 服务器：
 /Applications/artdesign.app/Contents/MacOS/artdesign --mcp
 ```
 
-提供 9 个工具：`list_styles` / `get_style` / `list_elements` / `list_inspirations` / `list_designs` / `read_design` / `list_docs` / `get_doc` / `write_doc`。
+提供 14 个工具：`list_styles` / `get_style` / `list_elements` / `list_inspirations` / `create_prototype` / `add_page` / `revise_prototype` / `get_prototype` / `list_prototypes` / `list_designs` / `read_design` / `list_docs` / `get_doc` / `write_doc`。
 
 在 App 的「连接 Agent」页点「接入」，会按各 Agent 自己的配置格式写入，其它配置原样保留：
 
